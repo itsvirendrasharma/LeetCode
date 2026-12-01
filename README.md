@@ -119,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/itsvirendrasharma/LeetCode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/itsvirendrasharma/LeetCode/tree/master/0066-plus-one) |
 | [0074-search-a-2d-matrix](https://github.com/itsvirendrasharma/LeetCode/tree/master/0074-search-a-2d-matrix) |
+| [0078-subsets](https://github.com/itsvirendrasharma/LeetCode/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0135-candy](https://github.com/itsvirendrasharma/LeetCode/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/0136-single-number) |
@@ -529,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/itsvirendrasharma/LeetCode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/0136-single-number) |
 | [0231-power-of-two](https://github.com/itsvirendrasharma/LeetCode/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/0268-missing-number) |
@@ -680,6 +682,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/itsvirendrasharma/LeetCode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/itsvirendrasharma/LeetCode/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/itsvirendrasharma/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Indexed Tree
 |  |

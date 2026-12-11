@@ -234,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2161-partition-array-according-to-given-pivot](https://github.com/itsvirendrasharma/LeetCode/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2824-count-pairs-whose-sum-is-less-than-target](https://github.com/itsvirendrasharma/LeetCode/tree/master/2824-count-pairs-whose-sum-is-less-than-target) |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsvirendrasharma/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/itsvirendrasharma/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## String
 |  |
 | ------- |
@@ -294,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3863-minimum-operations-to-sort-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/itsvirendrasharma/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3941-password-strength](https://github.com/itsvirendrasharma/LeetCode/tree/master/3941-password-strength) |
+| [3983-subsequence-after-one-replacement](https://github.com/itsvirendrasharma/LeetCode/tree/master/3983-subsequence-after-one-replacement) |
 ## Hash Table
 |  |
 | ------- |

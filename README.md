@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/itsvirendrasharma/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/itsvirendrasharma/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/itsvirendrasharma/LeetCode/tree/master/0027-remove-element) |
+| [0040-combination-sum-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/itsvirendrasharma/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/itsvirendrasharma/LeetCode/tree/master/0049-group-anagrams) |
 | [0066-plus-one](https://github.com/itsvirendrasharma/LeetCode/tree/master/0066-plus-one) |
@@ -697,6 +698,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/itsvirendrasharma/LeetCode/tree/master/0022-generate-parentheses) |
+| [0040-combination-sum-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/itsvirendrasharma/LeetCode/tree/master/0078-subsets) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/itsvirendrasharma/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Indexed Tree

@@ -256,6 +256,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0038-count-and-say](https://github.com/itsvirendrasharma/LeetCode/tree/master/0038-count-and-say) |
 | [0049-group-anagrams](https://github.com/itsvirendrasharma/LeetCode/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/itsvirendrasharma/LeetCode/tree/master/0058-length-of-last-word) |
+| [0131-palindrome-partitioning](https://github.com/itsvirendrasharma/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0151-reverse-words-in-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/itsvirendrasharma/LeetCode/tree/master/0205-isomorphic-strings) |
 | [0242-valid-anagram](https://github.com/itsvirendrasharma/LeetCode/tree/master/0242-valid-anagram) |
@@ -385,6 +386,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/itsvirendrasharma/LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/itsvirendrasharma/LeetCode/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/itsvirendrasharma/LeetCode/tree/master/0032-longest-valid-parentheses) |
+| [0131-palindrome-partitioning](https://github.com/itsvirendrasharma/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0343-integer-break](https://github.com/itsvirendrasharma/LeetCode/tree/master/0343-integer-break) |
 | [0410-split-array-largest-sum](https://github.com/itsvirendrasharma/LeetCode/tree/master/0410-split-array-largest-sum) |
 | [0458-poor-pigs](https://github.com/itsvirendrasharma/LeetCode/tree/master/0458-poor-pigs) |
@@ -704,6 +706,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/itsvirendrasharma/LeetCode/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0090-subsets-ii) |
+| [0131-palindrome-partitioning](https://github.com/itsvirendrasharma/LeetCode/tree/master/0131-palindrome-partitioning) |
 | [0216-combination-sum-iii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0216-combination-sum-iii) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/itsvirendrasharma/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
 ## Binary Indexed Tree

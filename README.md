@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/itsvirendrasharma/LeetCode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/itsvirendrasharma/LeetCode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/itsvirendrasharma/LeetCode/tree/master/0027-remove-element) |
+| [0037-sudoku-solver](https://github.com/itsvirendrasharma/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/itsvirendrasharma/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/itsvirendrasharma/LeetCode/tree/master/0049-group-anagrams) |
@@ -317,6 +318,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/itsvirendrasharma/LeetCode/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/itsvirendrasharma/LeetCode/tree/master/0013-roman-to-integer) |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0037-sudoku-solver](https://github.com/itsvirendrasharma/LeetCode/tree/master/0037-sudoku-solver) |
 | [0041-first-missing-positive](https://github.com/itsvirendrasharma/LeetCode/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/itsvirendrasharma/LeetCode/tree/master/0049-group-anagrams) |
 | [0141-linked-list-cycle](https://github.com/itsvirendrasharma/LeetCode/tree/master/0141-linked-list-cycle) |
@@ -506,6 +508,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/itsvirendrasharma/LeetCode/tree/master/0037-sudoku-solver) |
 | [0074-search-a-2d-matrix](https://github.com/itsvirendrasharma/LeetCode/tree/master/0074-search-a-2d-matrix) |
 | [0240-search-a-2d-matrix-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0240-search-a-2d-matrix-ii) |
 | [1901-find-a-peak-element-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/1901-find-a-peak-element-ii) |
@@ -717,6 +720,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/itsvirendrasharma/LeetCode/tree/master/0022-generate-parentheses) |
+| [0037-sudoku-solver](https://github.com/itsvirendrasharma/LeetCode/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/0040-combination-sum-ii) |
 | [0051-n-queens](https://github.com/itsvirendrasharma/LeetCode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/itsvirendrasharma/LeetCode/tree/master/0078-subsets) |
@@ -745,5 +749,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Algorithm X
 |  |
 | ------- |
+| [0037-sudoku-solver](https://github.com/itsvirendrasharma/LeetCode/tree/master/0037-sudoku-solver) |
 | [0051-n-queens](https://github.com/itsvirendrasharma/LeetCode/tree/master/0051-n-queens) |
+## Dancing Links
+|  |
+| ------- |
+| [0037-sudoku-solver](https://github.com/itsvirendrasharma/LeetCode/tree/master/0037-sudoku-solver) |
 <!---LeetCode Topics End-->

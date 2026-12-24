@@ -588,6 +588,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0371-sum-of-two-integers](https://github.com/itsvirendrasharma/LeetCode/tree/master/0371-sum-of-two-integers) |
 | [0389-find-the-difference](https://github.com/itsvirendrasharma/LeetCode/tree/master/0389-find-the-difference) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/itsvirendrasharma/LeetCode/tree/master/1863-sum-of-all-subset-xor-totals) |
+| [2220-minimum-bit-flips-to-convert-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/2220-minimum-bit-flips-to-convert-number) |
 | [2317-maximum-xor-after-operations](https://github.com/itsvirendrasharma/LeetCode/tree/master/2317-maximum-xor-after-operations) |
 | [3644-maximum-k-to-sort-a-permutation](https://github.com/itsvirendrasharma/LeetCode/tree/master/3644-maximum-k-to-sort-a-permutation) |
 ## Enumeration

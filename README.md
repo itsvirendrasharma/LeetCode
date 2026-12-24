@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/itsvirendrasharma/LeetCode/tree/master/0268-missing-number) |
 | [0282-expression-add-operators](https://github.com/itsvirendrasharma/LeetCode/tree/master/0282-expression-add-operators) |
 | [0292-nim-game](https://github.com/itsvirendrasharma/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/itsvirendrasharma/LeetCode/tree/master/0319-bulb-switcher) |
 | [0343-integer-break](https://github.com/itsvirendrasharma/LeetCode/tree/master/0343-integer-break) |
 | [0367-valid-perfect-square](https://github.com/itsvirendrasharma/LeetCode/tree/master/0367-valid-perfect-square) |
 | [0371-sum-of-two-integers](https://github.com/itsvirendrasharma/LeetCode/tree/master/0371-sum-of-two-integers) |
@@ -673,6 +674,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0292-nim-game](https://github.com/itsvirendrasharma/LeetCode/tree/master/0292-nim-game) |
+| [0319-bulb-switcher](https://github.com/itsvirendrasharma/LeetCode/tree/master/0319-bulb-switcher) |
 | [1227-airplane-seat-assignment-probability](https://github.com/itsvirendrasharma/LeetCode/tree/master/1227-airplane-seat-assignment-probability) |
 ## Probability and Statistics
 |  |

@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3100-water-bottles-ii](https://github.com/itsvirendrasharma/LeetCode/tree/master/3100-water-bottles-ii) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/itsvirendrasharma/LeetCode/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3227-vowels-game-in-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/3227-vowels-game-in-a-string) |
+| [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/itsvirendrasharma/LeetCode/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/itsvirendrasharma/LeetCode/tree/master/3289-the-two-sneaky-numbers-of-digitville) |
 | [3300-minimum-element-after-replacement-with-digit-sum](https://github.com/itsvirendrasharma/LeetCode/tree/master/3300-minimum-element-after-replacement-with-digit-sum) |
 | [3360-stone-removal-game](https://github.com/itsvirendrasharma/LeetCode/tree/master/3360-stone-removal-game) |
@@ -332,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/itsvirendrasharma/LeetCode/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3110-score-of-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/3110-score-of-a-string) |
 | [3227-vowels-game-in-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/3227-vowels-game-in-a-string) |
+| [3274-check-if-two-chessboard-squares-have-the-same-color](https://github.com/itsvirendrasharma/LeetCode/tree/master/3274-check-if-two-chessboard-squares-have-the-same-color) |
 | [3498-reverse-degree-of-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/itsvirendrasharma/LeetCode/tree/master/3760-maximum-substrings-with-distinct-start) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/itsvirendrasharma/LeetCode/tree/master/3863-minimum-operations-to-sort-a-string) |
